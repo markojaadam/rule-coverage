@@ -4,4 +4,5 @@ This project follows [Semantic Versioning](https://semver.org). Before 1.0, mino
 
 ## 0.1.0 - unreleased
 
-- Initial release.
+- Initial release: `analyze()` with per-rule coverage, first-match shadowing,
+  pairwise overlap, failure accounting, hard limits and deterministic JSON reports.
