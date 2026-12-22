@@ -2,8 +2,6 @@
 
 Measure empirical coverage and overlap of named predicates.
 
-Status: pre-release.
-
 Routing, classification and validation rules are often plain predicates. Given a
 corpus of records, `rule-coverage` reports which rules match nothing, which
 overlap, and which never win under first-match order. It works on arbitrary
